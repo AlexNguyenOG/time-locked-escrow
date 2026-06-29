@@ -1,0 +1,9 @@
+[package]
+name = "rust-drills"
+version = "0.1.0"
+edition = "2021"
+description = "Beginner Rust muscle-memory drills (no Solana)"
+
+[[bin]]
+name = "rust-drills"
+path = "src/main.rs"
